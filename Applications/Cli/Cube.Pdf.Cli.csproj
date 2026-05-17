@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Version>0.1.0</Version>
+        <Authors>clown;cube-soft</Authors>
+        <Company>CubeSoft</Company>
+        <Product>CubePDF CLI</Product>
+        <Description>Command line PDF editor for CubePDF Utility operations.</Description>
+        <Copyright>Copyright (c) CubeSoft, Inc.</Copyright>
+        <AssemblyName>cubepdf-cli</AssemblyName>
+        <RootNamespace>Cube.Pdf.Cli</RootNamespace>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net47</TargetFramework>
+        <LangVersion>latest</LangVersion>
+        <IsPackable>false</IsPackable>
+        <Prefer32Bit>true</Prefer32Bit>
+        <Optimize>true</Optimize>
+        <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+        <DefineConstants Condition=" '$(Configuration)' == 'Debug' ">DEBUG;TRACE</DefineConstants>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+        <OutputPath>bin\Any CPU\$(Configuration)\</OutputPath>
+    </PropertyGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\..\Libraries\Itext\Cube.Pdf.Itext.csproj" />
+        <ProjectReference Include="..\..\Libraries\Pdfium\Cube.Pdf.Pdfium.csproj" />
+        <Reference Include="System.Drawing" />
+    </ItemGroup>
+</Project>
